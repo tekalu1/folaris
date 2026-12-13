@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <title>Folaris</title>
+    <script>
+      ;(() => {
+        let stored = null
+        try {
+          stored = window.localStorage.getItem('folaris-theme')
+        } catch {
+          stored = null
+        }
+        const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches
+        const theme = stored === 'light' || stored === 'dark' ? stored : prefersLight ? 'light' : 'dark'
+        document.documentElement.dataset.theme = theme
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

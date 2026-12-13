@@ -1,0 +1,55 @@
+@import '@fontsource-variable/inter/index.css';
+@import '@fontsource/noto-sans-jp/japanese-400.css';
+@import '@fontsource/noto-sans-jp/japanese-500.css';
+@import '@fontsource/noto-sans-jp/japanese-900.css';
+@import '@fontsource/instrument-serif/400.css';
+@import '@fontsource/instrument-serif/400-italic.css';
+@import 'tailwindcss';
+@import './design/tokens.generated.css';
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--c-bg);
+    color: var(--c-ink);
+    font-family: var(--font-body);
+    font-size: var(--fs-14);
+    line-height: var(--lh-body);
+    font-weight: var(--fw-reg);
+    letter-spacing: var(--ls-tight);
+    font-feature-settings: 'palt';
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button {
+    touch-action: manipulation;
+  }
+
+  input,
+  textarea,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: var(--sz-ring) solid var(--c-focus);
+    outline-offset: var(--sp-0);
+  }
+}
+
+@layer utilities {
+  .obj-checker {
+    background-color: var(--c-well);
+    background-image:
+      linear-gradient(45deg, color-mix(in srgb, var(--c-ink) 14%, transparent) 25%, transparent 25%),
+      linear-gradient(-45deg, color-mix(in srgb, var(--c-ink) 14%, transparent) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, color-mix(in srgb, var(--c-ink) 14%, transparent) 75%),
+      linear-gradient(-45deg, transparent 75%, color-mix(in srgb, var(--c-ink) 14%, transparent) 75%);
+    background-position: 0 0, 0 calc(var(--sp-2) / 2), calc(var(--sp-2) / 2) calc(var(--sp-2) / -2), calc(var(--sp-2) / -2) 0;
+    background-size: var(--sp-2) var(--sp-2);
+  }
+}

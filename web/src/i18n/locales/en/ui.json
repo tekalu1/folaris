@@ -1,0 +1,1072 @@
+{
+  "appTitle": "Folaris",
+  "frame": {
+    "flow": "Steps",
+    "list": "All works",
+    "chat": "AI chat",
+    "stale": "Some scenes need remaking",
+    "newWork": "New work",
+    "step": {
+      "plan": "Plan",
+      "make": "Make",
+      "export": "Export",
+      "sources": "Sources"
+    },
+    "next": {
+      "make0": "Make with this script",
+      "make1": "Go to Make",
+      "stale": "Apply and make",
+      "exp": "Go to Export",
+      "list": "Back to the list",
+      "script": "Write the script",
+      "plan": "Go to Plan"
+    },
+    "nextShort": {
+      "make0": "Make",
+      "make1": "Make",
+      "stale": "Apply",
+      "exp": "Export",
+      "list": "List",
+      "script": "Script",
+      "plan": "Plan"
+    },
+    "view": "View",
+    "newVideo": "New video"
+  },
+  "menu": {
+    "help": "How to use"
+  },
+  "markdown": {
+    "source": "Source {{n}}"
+  },
+  "attach": {
+    "pick": "Attach",
+    "kind": {
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "doc": "Document",
+      "sheet": "Sheet",
+      "other": "File"
+    },
+    "sending": "Sending {{percent}}%",
+    "failed": "Couldn't send",
+    "save": "Save {{name}}",
+    "remove": "Remove {{name}}",
+    "tooMany": "You can attach up to {{max}} files"
+  },
+  "chat": {
+    "title": "AI",
+    "close": "Close chat",
+    "open": "Open chat",
+    "fold": "Fold chat",
+    "ask": "Ask AI",
+    "askLabel": "Request to AI",
+    "send": "Send",
+    "stop": "Stop",
+    "picture": {
+      "make": "Make the pictures",
+      "countOnly": "{{n}} pictures"
+    },
+    "history": "Past chats",
+    "newChat": "New chat",
+    "newMessages": "New messages",
+    "item": "{{title}} ({{when}})",
+    "empty": "Write what you want to change below.",
+    "thinking": "Thinking",
+    "waiting": "Busy right now. Please wait a moment",
+    "cancelled": "Stopped.",
+    "retry": "Try again",
+    "continue": "Continue",
+    "continueAsk": "Please continue from where you left off.",
+    "before": "Before",
+    "beforeScene": "Before · scene {{scene}}",
+    "after": "After",
+    "sec": "{{s}} s",
+    "min": "{{m}} min {{s}} s",
+    "count": "{{done}} / {{total}}",
+    "auto": {
+      "mode": "How planning goes",
+      "ask": "One by one",
+      "askTip": "Ask one thing at a time",
+      "auto": "auto",
+      "autoTip": "Let the AI decide and go on",
+      "placeholder": "Ask about the verified findings",
+      "intro": "Going on in **auto**. I'll leave a short line here for each decision. Press **Stop** any time, then mark the documents to ask for changes.",
+      "stopped": "Stopped. What was decided so far is in the documents. To change something, put a **mark** on the documents and send it.",
+      "done": "**auto** finished the plan. Press **Make** at the top right to make the scenes, pictures and voice. To change something, put a **mark** on the documents and send it.",
+      "deciding": "Deciding \"{{item}}\"",
+      "writing": "Writing the research and the script",
+      "choosing": "Choosing references",
+      "making": "Wrapping up",
+      "row": {
+        "theme": "Topic",
+        "research": "Research",
+        "script": "Script",
+        "refs": "References",
+        "make": "Make",
+        "stop": "Stopped"
+      },
+      "research": "From {{n}} sources",
+      "script": "{{n}} lines · {{sec}} s",
+      "refs": "Chose {{n}}",
+      "make": "Stopped at the entrance (nothing made yet)",
+      "byStop": "Kept so far in the documents",
+      "bySend": "Doing what you asked first",
+      "open": "See in the documents"
+    },
+    "changes_one": "{{count}} change",
+    "changes_other": "{{count}} changes",
+    "changesUndone_one": "Undid {{count}} change",
+    "changesUndone_other": "Undid {{count}} changes",
+    "undoChange": "Undo",
+    "redoChange": "Redo"
+  },
+  "mark": {
+    "mode": "Marking",
+    "start": "Mark",
+    "startDoc": "Mark the plan",
+    "end": "Done marking",
+    "unsent_one": "{{count}} mark not sent yet",
+    "unsent_other": "{{count}} marks not sent yet",
+    "send": "Send",
+    "discard": "Discard",
+    "remove": "Remove mark",
+    "comment": "Note",
+    "commentLabel": "Note for mark {{n}}",
+    "at": "Scene {{scene}} · {{time}}",
+    "fixThese": "Fix the marked spots",
+    "docs": "Plan documents",
+    "docItem": "{{doc}} · {{label}}",
+    "doc": {
+      "brief": "Brief",
+      "research": "Research",
+      "script": "Script",
+      "reference": "Reference"
+    },
+    "place": {
+      "center": "center",
+      "top": "top",
+      "bottom": "bottom",
+      "left": "left",
+      "right": "right",
+      "leftTop": "top left",
+      "leftBottom": "bottom left",
+      "rightTop": "top right",
+      "rightBottom": "bottom right"
+    },
+    "label": {
+      "caption": "Caption “{{text}}”",
+      "captionArea": "Caption area “{{text}}”",
+      "image": "Picture · {{place}}",
+      "area": "Area · {{place}}"
+    },
+    "kv": "{{name}}: {{value}}",
+    "empty": "(empty)",
+    "seconds": "{{sec}} s",
+    "name": {
+      "title": "Title",
+      "length": "Length"
+    },
+    "fact": "Fact {{n}}: {{text}}",
+    "source": "Source {{n}}: {{text}}",
+    "sentence": "Line {{n}}: {{text}}",
+    "shown": "Option {{n}}",
+    "shownGroup": "Options from AI",
+    "scene": "Scene {{n}}: {{text}}"
+  },
+  "source": {
+    "use": "Use {{name}}",
+    "listen": "Preview {{name}}",
+    "modes": "How to get it",
+    "mode": {
+      "find": "Search",
+      "make": "Make",
+      "up": "Upload"
+    },
+    "query": "Search words",
+    "prompt": "What to make",
+    "make": "Make",
+    "makeAgain": "Make again",
+    "making": "Making",
+    "finding": "Searching",
+    "none": "Nothing found",
+    "seconds": "{{n}} s",
+    "madeList": "Made",
+    "more": "More actions for {{name}}",
+    "remove": "Delete",
+    "removeUsed": "A song in use can't be deleted",
+    "mood": {
+      "bright": "Bright",
+      "calm": "Relaxed",
+      "comic": "Comical",
+      "cool": "Cool",
+      "moving": "Moving"
+    },
+    "tempos": "Tempo",
+    "tempo": {
+      "slow": "Slow",
+      "normal": "Medium",
+      "fast": "Fast"
+    },
+    "words": "Add in words",
+    "subjects": "Subjects to show",
+    "refs": {
+      "label": "References",
+      "attach": "Attach a reference",
+      "detach": "Detach {{name}}"
+    },
+    "choose": "Choose a file",
+    "limit": {
+      "image": "PNG, JPG · up to {{mb}} MB",
+      "video": "MP4, MOV · up to {{mb}} MB",
+      "audio": "MP3, WAV · up to {{mb}} MB"
+    },
+    "sending": "Sending {{name}}",
+    "sounds": "Sounds",
+    "refuse": {
+      "type": "This type of file can't be used",
+      "size": "Use a file of {{mb}} MB or less"
+    },
+    "failed": "That didn't work",
+    "blocked": "No model or key is set",
+    "up": "Upload"
+  },
+  "sources": {
+    "pages_one": "{{n}} page",
+    "pages_other": "{{n}} pages",
+    "tokens": "~{{n}} tokens",
+    "limit": {
+      "label": "Share of the one-request limit",
+      "fits": "Fits in one request (limit {{limit}} tokens)",
+      "over": "{{over}} tokens over the {{limit}}-token limit for one request. Remove a PDF to read the bundle."
+    },
+    "docsLabel": "PDFs in this bundle",
+    "empty": {
+      "title": "Drop your PDFs here",
+      "sub": "Add as many as you need. Every page goes into one request, so a finding can draw on the whole bundle at once."
+    },
+    "drop": "Drop more PDFs here",
+    "pick": "Choose PDFs",
+    "notPdf_one": "Skipped {{count}} file that is not a PDF.",
+    "notPdf_other": "Skipped {{count}} files that are not PDFs.",
+    "doc": {
+      "extracting": "Extracting text · {{done}} / {{total}} pages",
+      "opening": "Opening…",
+      "extractLabel": "Extracting {{name}}",
+      "failed": "Could not extract text from this PDF. Remove it to read the rest.",
+      "remove": "Remove {{name}}",
+      "waitExtract": "Wait until the text is extracted",
+      "waitRead": "Wait until the reading finishes, or cancel it",
+      "uploading": "Uploading · {{share}}%",
+      "uploadLabel": "Uploading {{name}}",
+      "dismiss": "Dismiss {{name}}",
+      "uploadFailed": "Upload failed: {{reason}}"
+    },
+    "focus": {
+      "label": "Question (optional)",
+      "placeholder": "e.g. What changed between the earliest and the latest documents?"
+    },
+    "read": "Read all pages in one request",
+    "readAgain": "Read all pages again",
+    "blocked": {
+      "none": "Add at least one PDF first.",
+      "uploading": "Wait for the uploads to finish.",
+      "extracting": "Wait until the text of every PDF is extracted.",
+      "failed": "Remove the PDFs that could not be read.",
+      "over": "The bundle is over the one-request limit. Remove a PDF first.",
+      "reading": "Already reading."
+    },
+    "process": {
+      "title": "How the bundle is read",
+      "sub": "The whole bundle goes into a single request. Every finding must quote a page that really exists."
+    },
+    "step": {
+      "extract": "Extracting text",
+      "read": "Reading the whole bundle",
+      "readNote": "1 request",
+      "locate": "Locating each quote",
+      "check": "Checking each finding",
+      "verified": "Verified"
+    },
+    "state": {
+      "done": "done",
+      "now": "in progress",
+      "wait": "not started",
+      "stop": "stopped here"
+    },
+    "elapsed": "Elapsed {{time}}",
+    "cancel": "Cancel",
+    "cancelling": "Cancelling…",
+    "patience": "A bundle of thousands of pages takes about 7 minutes. You can leave this page and come back.",
+    "failed": {
+      "unreadable": "Some PDFs could not be read.",
+      "too_large": "The bundle was too large for one request.",
+      "request_failed": "The request failed.",
+      "quote_mismatch": "None of the quotes could be found in the bundle.",
+      "stale": "The PDFs changed while reading.",
+      "timeout": "The request timed out.",
+      "cancelled": "Reading was cancelled.",
+      "bad_output": "The answer could not be understood."
+    },
+    "sent0": "No request was sent.",
+    "sent1": "One request was sent.",
+    "stale": "The PDFs changed since the last reading. Read again to see findings for this bundle.",
+    "measured": {
+      "real": "1 full-context request",
+      "fake": "1 simulated request",
+      "input": "{{n}} input tokens",
+      "estimated": "Estimated",
+      "time": "{{m}}m {{s}}s",
+      "reused": "Same bundle and focus as before, so the earlier reading was reused.",
+      "label": "Measured for this reading"
+    },
+    "sample": "Sample data",
+    "sampleNote": "No API key is set, so the reading is simulated and its findings are a sample.",
+    "openSources": "Open Sources",
+    "findings": {
+      "title_one": "{{count}} verified finding",
+      "title_other": "{{count}} verified findings",
+      "quotes_one": "{{count}} quote",
+      "quotes_other": "{{count}} quotes",
+      "page": "p. {{page}}",
+      "quote": "“{{text}}”",
+      "open": "Enlarge page {{page}} of {{name}}",
+      "big": "Page {{page}} · {{name}}",
+      "close": "Close",
+      "none": "No finding held up against the pages. Try another focus or add PDFs."
+    },
+    "dropped": {
+      "title_one": "{{count}} finding dropped",
+      "title_other": "{{count}} findings dropped",
+      "reason": {
+        "quote_mismatch": "Quote not found in the bundle",
+        "reject": "Not supported by the quoted pages"
+      }
+    },
+    "write": "Write the script from these findings",
+    "toPlan": "Go to the plan",
+    "loadFailed": "Could not load the sources: {{reason}}"
+  },
+  "show": {
+    "pick": "Choose",
+    "mark": "Mark and reply",
+    "marked": "Marked option",
+    "decided": "Chose {{name}}"
+  },
+  "refs": {
+    "remove": "Remove {{name}}",
+    "ai": "AI",
+    "mine": "Mine",
+    "add": "Add",
+    "kind": "Reference type",
+    "addKind": {
+      "image": "Image",
+      "video": "Video",
+      "url": "URL"
+    },
+    "url": "Reference URL",
+    "urlHint": "URL of a YouTube or web page",
+    "put": "Add",
+    "badUrl": "Use a URL that starts with http or https",
+    "byAi": "{{n}} by AI",
+    "sending": "Sending",
+    "filter": "Filter by tag. Pick one to keep only the references with that word",
+    "all": "All",
+    "tagAdd": "Add a tag to {{name}}",
+    "tagInput": "Tag word",
+    "tagHint": "Type a word, press Enter",
+    "tagRemove": "Remove tag \"{{tag}}\"",
+    "board": "References. Drop or paste images, videos or URLs to add them",
+    "empty": "None yet. You can go on to the script without them. Drop or paste images, videos or URLs here to add them",
+    "site": {
+      "youtube": "YouTube",
+      "web": "Web",
+      "codrops": "Codrops",
+      "design": "Design gallery",
+      "image": "Image",
+      "video": "Video"
+    },
+    "finding": "Searching",
+    "missed": "Nothing found. You can add references later"
+  },
+  "planDocs": {
+    "label": "Planning docs",
+    "tab": {
+      "brief": "Brief",
+      "research": "Research",
+      "script": "Script",
+      "refs": "References"
+    },
+    "empty": {
+      "script": "No script yet. Verify the findings in Sources, then write the script."
+    },
+    "thinking": {
+      "script": "Writing the script"
+    },
+    "brief": {
+      "decided": "{{n}} / {{total}} decided",
+      "asking": "Asking now",
+      "undecided": "Not decided yet",
+      "edit": "Edit the brief",
+      "cancel": "Cancel",
+      "save": "Done",
+      "row": {
+        "audience": "For whom",
+        "tone": "Tone",
+        "look": "Look",
+        "kind": "Approach",
+        "format": "Format",
+        "style": "Style",
+        "music": "BGM",
+        "angle": "Angle"
+      },
+      "tempo": {
+        "label": "BGM tempo",
+        "slow": "Slow",
+        "normal": "Normal",
+        "fast": "Fast"
+      },
+      "music": {
+        "mood": "Mood (e.g. piano over rain)",
+        "words": "Add in words (e.g. ukulele)",
+        "auto": "Chosen to match the video"
+      },
+      "style": {
+        "auto": "Let the AI choose",
+        "autoHint": "The AI chooses a style",
+        "autoNow": "The AI chooses a style (now {{chosen}})",
+        "autoValue": "AI's choice",
+        "chosen": "AI's choice ({{chosen}})",
+        "explain": "Explainer",
+        "explainHint": "From question to answer, with the facts",
+        "story": "Story",
+        "storyHint": "Tell one story",
+        "roundup": "Roundup",
+        "roundupHint": "Rank or list the picks",
+        "custom": "In my own words",
+        "customHint": "Describe it briefly",
+        "customOwn": "my words",
+        "customPlaceholder": "e.g. compare and choose",
+        "examples": "Examples in your own words",
+        "example": {
+          "compare": "Compare and choose",
+          "faq": "Answer common questions",
+          "ranking": "Ranking"
+        },
+        "decide": "Done"
+      }
+    },
+    "script": {
+      "scenes": "{{n}} scenes · {{sec}} s",
+      "sentences": "{{n}} lines · {{sec}} s",
+      "scene": "Scene {{n}}",
+      "sentence": "Line {{n}}",
+      "edit": "Edit the script of {{name}}",
+      "narration": "Narration of {{name}}",
+      "caption": "Captions of {{name}} (one per line)",
+      "headVoice": "Change the work's voice ({{name}}, {{speed}}×)",
+      "headMusic": "Change the work's BGM",
+      "musicNone": "Pick a BGM",
+      "musicTitle": "BGM",
+      "musicMood": "BGM mood",
+      "moods": "Mood words",
+      "moodBright": "Bright",
+      "moodCalm": "Relaxed",
+      "moodComic": "Comical",
+      "moodUkulele": "Ukulele",
+      "moodPiano": "Piano",
+      "moodRain": "Rain",
+      "moodJoin": ", ",
+      "direction": "Direction note of {{name}}",
+      "directionPlaceholder": "Direction note",
+      "voiceChip": "Pick the voice of {{name}}",
+      "voiceSame": "Same as the work",
+      "lengthChip": "Set the length of {{name}}",
+      "lengthFollow": "Match the narration",
+      "lengthFixed": "Length {{sec}} s",
+      "lengthTitle": "Length",
+      "lengthFix": "Set in seconds",
+      "lengthSec": "Length (seconds)",
+      "lengthUnit": "s",
+      "lengthNow": "Now {{sec}} s",
+      "noNarration": "No narration",
+      "addSilent": "Add a row without narration"
+    },
+    "research": {
+      "title": "Research",
+      "edit": "Edit research",
+      "empty": "Not researched yet",
+      "plan": "What this video says",
+      "facts": "Findings {{n}}",
+      "fact": "Fact {{n}}",
+      "cite": "Sources of {{name}}",
+      "removeFact": "Remove {{name}}",
+      "addFact": "Add a fact",
+      "unverified": "Unverified",
+      "unverifiedWhy": "Unverified · {{why}}",
+      "warnings": "Notes on the research",
+      "sources": "Sources",
+      "used": "{{n}} / {{total}} used",
+      "source": "Source {{n}}",
+      "sourceTitle": "Title of {{name}}",
+      "sourceTitleHint": "Title",
+      "sourceUrl": "URL of {{name}}",
+      "removeSource": "Remove {{name}}",
+      "addSource": "Add a source",
+      "hint": "You can write Markdown. [1] is a source number"
+    }
+  },
+  "format": {
+    "title": "Work format",
+    "change": "Change format (now {{format}})",
+    "size": "{{w}} × {{h}}",
+    "cropped": "Pictures were re-cropped to the new format (free; the originals are kept).",
+    "remakeTitle": "Scenes to redraw with AI",
+    "all": "All",
+    "remake": "Redraw {{n}}",
+    "keep": "Keep as is",
+    "close": "Close"
+  },
+  "newWork": {
+    "title": "New work",
+    "format": "Format",
+    "kind": "Approach",
+    "make": "Create",
+    "cancel": "Cancel"
+  },
+  "works": {
+    "list": "Your works",
+    "title": "Works",
+    "kind": {
+      "studio": "Free-form",
+      "short": "Short"
+    },
+    "filter": "Type",
+    "all": "All",
+    "search": "Search",
+    "searchStop": "Stop searching",
+    "searchField": "Search your works",
+    "empty": "Nothing found",
+    "clear": "Clear filters",
+    "none": "No works yet",
+    "making": "Making",
+    "progress": "Progress",
+    "now": "Just now",
+    "more": "Actions for “{{title}}”",
+    "delete": "Delete",
+    "deleteTitle": "Delete “{{title}}”?",
+    "deleteBody": "This deletes the script, pictures, sound, exported videos and the media you added. It cannot be undone.",
+    "cancel": "Cancel",
+    "deleteFailed": "Could not delete it. Please try again.",
+    "loadFailed": "Could not load your works.",
+    "retry": "Try again",
+    "untitled": "Untitled",
+    "createFailed": "Could not create the video: {{reason}}"
+  },
+  "storage": {
+    "files": "Files",
+    "first": "How to make your first video"
+  },
+  "studio": {
+    "studioBadge": "Studio",
+    "lockedHint": "View only in Short",
+    "play": "Play",
+    "pause": "Pause",
+    "timeline": "Timeline",
+    "seek": "Playback position",
+    "seekValue": "{{now}} / {{total}}",
+    "track": {
+      "video": "Video",
+      "caption": "Captions",
+      "voice": "Voice",
+      "bgm": "Music"
+    },
+    "scene": "Scene {{n}}",
+    "scenes": "{{n}} scenes · {{time}}",
+    "songRange": "Scenes {{from}}–{{to}}",
+    "scriptRows": "Script rows",
+    "editScene": "Edit scene {{n}}",
+    "editSong": "Edit the music “{{name}}”",
+    "addSong": "Add music",
+    "noSong": "No music yet",
+    "markAt": "Mark {{n}}: {{label}}",
+    "maximize": "Enlarge the preview",
+    "restore": "Back to normal size",
+    "empty": "No scenes yet",
+    "kind": {
+      "image": "Image",
+      "video": "Video clip",
+      "text": "Text",
+      "voice": "Voice",
+      "sound": "Sound",
+      "object2d": "2D",
+      "object3d": "3D"
+    },
+    "addTrack": "Add a track",
+    "addTrackShort": "Track",
+    "moveTrack": "Move {{name}}",
+    "removeTrack": "Remove the {{name}} track",
+    "editTrack": "Edit {{name}}",
+    "trackMenu": "{{name}} track",
+    "trackEdit": "Edit",
+    "trackUp": "Move up",
+    "trackDown": "Move down",
+    "trackRemove": "Remove",
+    "trackEmpty": "Empty",
+    "trackClose": "Close",
+    "trackAsk": "Ask AI",
+    "trackUndo": "Undo",
+    "trackDone": "Done",
+    "trackText": "Text to show",
+    "trackVoiceText": "Text to read aloud",
+    "textLook": "Text look",
+    "textFont": "Typeface",
+    "textColor": "Text colour",
+    "textBack": "Text background",
+    "font": {
+      "gothic": "Gothic",
+      "mincho": "Mincho",
+      "maru": "Rounded"
+    },
+    "back": {
+      "none": "None",
+      "band": "Band",
+      "shadow": "Shadow"
+    },
+    "askTrack": "For the {{name}} track, ",
+    "addObject2d": "2D object",
+    "addObject3d": "3D object",
+    "objectMake": "Make an object from a sentence",
+    "objectPrompt": "What to make",
+    "objectPromptHint": "e.g. a white mug with steam rising",
+    "objectWays": "How to make it",
+    "objectWay": {
+      "llm": "Standard",
+      "quiverai": "QuiverAI",
+      "tripo": "Tripo"
+    },
+    "objectCandidate": "Option {{n}}",
+    "objectMove": "Move or resize {{name}}",
+    "duration": "Duration (s)",
+    "follow": "Follow voice",
+    "sceneRow": "Scenes",
+    "outside": "Outside scenes",
+    "duplicate": "Duplicate",
+    "split": "Split at playhead",
+    "front": "Bring forward",
+    "sendBackward": "Send backward",
+    "detach": "Detach from scene",
+    "attach": "Attach to scene {{n}}",
+    "deleteClip": "Delete",
+    "fixed": "Fixed",
+    "seconds": "{{n}} s",
+    "sceneMenu": "Scene {{n}}",
+    "sceneEarlier": "Earlier",
+    "sceneLater": "Later",
+    "scenePrepend": "Add a scene at the start",
+    "sceneAdd": "Add a scene after",
+    "sceneRemove": "Remove",
+    "unverified": "Source not checked",
+    "remakeAll": "Remake all",
+    "remakeAllImage": "Remake every picture",
+    "remakeAllVoice": "Remake every voice",
+    "line": {
+      "x": "Position X",
+      "y": "Position Y",
+      "w": "Size",
+      "opacity": "Opacity",
+      "gainDb": "Volume",
+      "pan": "Pan",
+      "rot": "Rotation",
+      "glow": {
+        "amount": "Glow"
+      },
+      "zoom": {
+        "amount": "Scale"
+      },
+      "push": {
+        "amount": "Push"
+      },
+      "flow": {
+        "amount": "Flow"
+      },
+      "rise": {
+        "sec": "Duration"
+      },
+      "fade": {
+        "inSec": "Fade in",
+        "outSec": "Fade out"
+      }
+    },
+    "lineOpen": "Open the value lines of {{name}}",
+    "lineClose": "Close the value lines of {{name}}",
+    "lineAllOpen": "Open all value lines",
+    "lineAllClose": "Close all value lines",
+    "lineKey": "{{name}} key at {{time}} s (← → time, ↑ ↓ value, Delete removes)",
+    "clipAdd": "Add a clip to {{name}}",
+    "editClip": "Edit clip {{n}} of {{name}}",
+    "clipSpan": "Clip {{n}}",
+    "clipPick": "Clip to edit",
+    "basic": "Basic",
+    "clipLength": "Length",
+    "words": "Text",
+    "replaceClip": "Replace",
+    "askClip": "For {{name}} clip {{n}} at {{time}} s, ",
+    "favorites": "Favorites",
+    "palette": "Palette",
+    "usedColors": "Used in this project",
+    "hex": "Hex color",
+    "saveColor": "Add to favorites",
+    "effects": "Effects",
+    "noEffects": "No effects yet",
+    "removeEffect": "Remove {{name}}",
+    "flowDir": "Direction",
+    "effect": {
+      "glow": "Glow",
+      "rise": "Rise",
+      "zoom": "Zoom",
+      "push": "Push in",
+      "flow": "Flow",
+      "fade": "Fade"
+    },
+    "clipFrom": "Start",
+    "valuesSec": "s",
+    "keyPut": "Put a {{name}} key here",
+    "keyDrop": "Remove the {{name}} key here",
+    "objectUploadTypes": "{{types}} · up to {{mb}} MB",
+    "objectUploaded": "Uploaded files",
+    "objectTransparent": "transparent",
+    "modelLook": "3D look",
+    "modelBuiltin": {
+      "orb": "Light orb",
+      "cube": "Box",
+      "ring": "Ring",
+      "cone": "Cone"
+    },
+    "modelMade": "Made shape",
+    "modelWeight": "{{size}} · {{faces}} faces",
+    "modelNotMeasured": "Weight not measured yet",
+    "modelMotion": "Motion",
+    "modelMotionFirst": "First motion",
+    "modelLoop": "Repeat the motion",
+    "modelLoopShort": "Repeat",
+    "modelCamera": "Camera",
+    "modelReset": "Back to automatic",
+    "modelYaw": "Side angle",
+    "modelPitch": "Downward angle",
+    "modelDistance": "Distance",
+    "modelTooHeavy": "Too much 3D shown at once (about {{mb}} MiB; the limit is {{limit}} MiB). Move the times apart or use lighter models.",
+    "modelPreviewTooHeavy": "The 3D cannot be drawn (over the memory limit)",
+    "modelPreviewLoadFailed": "The 3D cannot be drawn (the file could not be loaded)"
+  },
+  "remake": {
+    "title_one": "Remake {{count}} scene",
+    "title_other": "Remake {{count}} scenes",
+    "titleAll": "Remake every scene",
+    "look": "The style changed, so every AI-drawn picture is drawn again.",
+    "voices": "The voice settings changed, so every voice is made again.",
+    "picture": "Picture",
+    "voice": "Voice",
+    "make": "Make",
+    "cancel": "Cancel",
+    "done_one": "Applied the script changes and remade {{count}} scene.",
+    "done_other": "Applied the script changes and remade {{count}} scenes.",
+    "doneAll": "Applied the script changes and remade every scene.",
+    "changed": "Changed row"
+  },
+  "export": {
+    "title": "Export",
+    "kind": "mp4",
+    "meta": "{{quality}} · {{time}}",
+    "shape": "Shape",
+    "vertical": "Vertical",
+    "quality": "Quality",
+    "captions": "Captions",
+    "captionsOn": "Include captions",
+    "bgm": "BGM",
+    "bgmOn": "Include BGM",
+    "voice": "Narration",
+    "voiceOn": "Include narration",
+    "go": "Export",
+    "busy": "Exporting",
+    "progress": "Export progress",
+    "queued": "Waiting for a turn",
+    "stop": "Stop exporting",
+    "stopped": "Export stopped",
+    "failed": "Couldn't export",
+    "done": "Exported",
+    "view": "View",
+    "save": "Save",
+    "again": "Again",
+    "stale": "The work changed after this export. Export again to get the current version.",
+    "unverified": "{{n}} item(s) with unchecked terms of use are included. Check their sources in the scenes before publishing.",
+    "noScenes": "You can export once there are scenes"
+  },
+  "pencil": {
+    "tabs": "What to edit",
+    "tab": {
+      "pic": "Picture",
+      "voice": "Voice",
+      "cap": "Caption",
+      "bgm": "BGM"
+    },
+    "range": "{{from}} – {{to}}",
+    "whole": "Whole video",
+    "voTitle": "Voice",
+    "voDialog": "Edit the video's voice",
+    "bgmDialog": "Edit the BGM",
+    "picKind": "Picture type",
+    "sameVoice": "Same as the video",
+    "sceneVoice": "Voice for this scene",
+    "voText": "Words to read",
+    "listen": "Listen",
+    "stop": "Stop",
+    "voiceMeta": "{{n}} chars · about {{sec}} / {{len}} s",
+    "capText": "Caption text",
+    "capMeta": "{{n}} / {{max}} chars",
+    "volume": "Volume",
+    "bgmOn": "Play BGM",
+    "bgmVolume": "BGM volume",
+    "voices": "The video's voice",
+    "speed": "Speed",
+    "speedLabel": "Reading speed",
+    "speedValue": "{{n}}×",
+    "listenVoice": "Listen to {{name}}",
+    "stopVoice": "Stop {{name}}",
+    "remake": "Remake",
+    "remaking": "{{k}} / {{n}}",
+    "voRow": "Edit the voice",
+    "askVo": "For the video's voice, ",
+    "askBgm": "For the video's BGM, ",
+    "askScene": "For the {{part}} of scene {{n}}, ",
+    "editCap": "Edit the caption of scene {{n}}",
+    "editVoice": "Edit the voice of scene {{n}}",
+    "fadeIn": "Fade in",
+    "fadeOut": "Fade out",
+    "duck": "Lower under the voice",
+    "color": {
+      "white": "White",
+      "yellow": "Yellow",
+      "red": "Red",
+      "orange": "Orange"
+    }
+  },
+  "boundary": {
+    "title": "Couldn't show {{area}}",
+    "lead": "The rest of the page still works. If trying again doesn't help, report it with the text below.",
+    "retry": "Try again"
+  },
+  "help": {
+    "back": "Back",
+    "nav": "Chapters",
+    "ch": {
+      "list": "List",
+      "faq": "Troubleshooting"
+    },
+    "pt": {
+      "list": {
+        "new": "Make a new one",
+        "newSub": "Add PDFs in Sources",
+        "kinds": "Filter by Free-form or Short",
+        "files": "Manage a work"
+      },
+      "plan": {
+        "chat": "Decide with the AI in the chat",
+        "one": "The AI asks one thing at a time",
+        "oneSub": "Ask about a finding or request a change",
+        "auto": "Hand it to AI with auto",
+        "autoSub": "Start with verified findings and let AI draft the script",
+        "docs": "Documents",
+        "docsSub": "Brief, research, script, references",
+        "pin": "Mark what to change",
+        "pinSub": "On the part of a document you want changed"
+      },
+      "make": {
+        "stage": "Switch between Free-form and Short",
+        "mark": "Add a mark and a comment",
+        "ai": "Send to the AI",
+        "aiSub": "It fixes all the marks and comments at once",
+        "hand": "Fix it yourself",
+        "handSub": "Captions, pictures and sound"
+      },
+      "export": {
+        "go": "Export",
+        "goSub": "Make an MP4",
+        "save": "Save",
+        "again": "Changed something? Export again",
+        "againSub": "It costs nothing"
+      }
+    },
+    "qa": {
+      "ai": {
+        "q": "The AI's changes aren't what I wanted",
+        "a": "Add a mark and say in a comment what to change and how.",
+        "hand": "You can also fix it yourself."
+      },
+      "gone": {
+        "q": "I want a deleted work back",
+        "a": "Deleted works and files can't be brought back."
+      }
+    }
+  },
+  "progress": {
+    "locale": "en-US",
+    "unknown": "unconfirmed",
+    "since": "{{seconds}}s ago",
+    "atTime": "as of {{time}}",
+    "count": "{{done}} / {{total}}",
+    "failedCount": " · {{n}} failed",
+    "savedCount": "saved {{done}} / {{total}}",
+    "elapsed": "elapsed {{time}}",
+    "aria": "{{stage}} progress",
+    "done": "{{stage}} is ready",
+    "makingMedia": "Making images and audio",
+    "preparing": "Preparing to start",
+    "waitingAnswer": "The answer body has not arrived yet",
+    "partialSuffix": " · some materials could not be made",
+    "images": "Images",
+    "audio": "Audio",
+    "render": "Rendering",
+    "retryBeats": "Retry unfinished materials",
+    "resume": "Resume",
+    "retry": {
+      "label": "Retrying automatically in {{seconds}}s",
+      "waiting": "Waiting for the retry to start",
+      "max": "{{max}} attempts",
+      "others": " ({{n}} more waiting to retry)",
+      "detail": "retry {{attempt}} / {{max}} · {{seconds}}s left"
+    },
+    "cancel": "Stop",
+    "cancelling": "Stopping",
+    "starting": "Starting…",
+    "detailsOpen": "Show details",
+    "detailsClose": "Hide details",
+    "stage": {
+      "brief": "Brief",
+      "research": "Research",
+      "script": "Script",
+      "beats": "Materials",
+      "render": "Video"
+    },
+    "tool": {
+      "research": "Research",
+      "fetch_url": "Page",
+      "save_notes": "Fact notes",
+      "save_script": "Script",
+      "ask_reader": "Reader check",
+      "split_beats": "Scene structure",
+      "generate_image": "Images",
+      "find_image": "Found images",
+      "synthesize": "Audio",
+      "make_bgm": "Make BGM and play it from the start",
+      "render": "Video",
+      "generic": "Step"
+    },
+    "connection": {
+      "checking": "Checking the connection",
+      "offline": "The connection cannot be confirmed. This is the last confirmed state.",
+      "reconnect": "Reconnect"
+    },
+    "offline": {
+      "label": "Connection cannot be confirmed",
+      "lastSeen": "Last confirmed {{time}} · showing the state at that time",
+      "waiting": "Waiting for the connection to recover"
+    },
+    "stopping": {
+      "label": "Stopping",
+      "note": "Waiting for the stop to be confirmed"
+    },
+    "error": {
+      "label": "The process could not be completed",
+      "images": "Could not make {{n}} images",
+      "note": "Saved content remains"
+    },
+    "cancelled": {
+      "label": "Stopped",
+      "note": "You can resume from the saved content"
+    },
+    "retryRun": "Retry",
+    "slow": {
+      "label": "Taking longer than usual",
+      "over": "Reached the waiting limit · confirming the stop",
+      "until": "Taking longer than usual · {{time}} to the limit"
+    },
+    "partial": {
+      "task": "Some steps failed · other materials are still being made",
+      "count": "{{n}} materials could not be made · other materials are still being made"
+    },
+    "future": {
+      "research": "Check and save sources and fact notes",
+      "render": "Save the MP4",
+      "assets": "Save the remaining materials"
+    },
+    "detail": {
+      "connection": "Connection to the app",
+      "unconfirmed": "Unconfirmed",
+      "polling": " (polling)",
+      "answer": "Answer body last received",
+      "noAnswer": "Not received yet",
+      "provider": "Provider response",
+      "renderedAt": "Rendering last updated",
+      "rendered": "Rendered frames",
+      "encoded": "Encoded frames",
+      "deadline": "Until the waiting limit",
+      "deadlineOf": "Until the {{tool}} waiting limit",
+      "researchNote": "A provider response does not mean search or the answer is complete. Names and counts of searched materials are unavailable.",
+      "renderNote": "This is the rendered share. The video is complete after encoding and saving the MP4.",
+      "countNote": "Counts are materials saved in this run. Saved materials remain even if you stop."
+    },
+    "duration": {
+      "subsecond": "under 1s",
+      "seconds": "{{seconds}}s",
+      "minutes": "{{minutes}}m {{seconds}}s"
+    },
+    "state": {
+      "cancelled": " (stopped)",
+      "partial": " (partially unfinished)",
+      "stopped": " (stopped)"
+    },
+    "close": "Close"
+  },
+  "studioRun": {
+    "notFound": "This video was not found."
+  },
+  "api": {
+    "failed": "Something went wrong. Please try again.",
+    "offline": "Could not connect."
+  },
+  "history": {
+    "title": "Change history",
+    "open": "Change history",
+    "close": "Close",
+    "today": "Today",
+    "byAi": "AI",
+    "byPerson": "You",
+    "didUndo": "Undone",
+    "didRedo": "Redone",
+    "didRestore": "Restored to this point",
+    "keptLine": "{{names}} changed later, so it was left as is",
+    "keptNote": " (kept the later changes to {{names}})",
+    "restoreHere": "Restore this point",
+    "undoThis": "Undo just this",
+    "viewing": " point",
+    "closeView": "Close",
+    "backToNow": "Back to current",
+    "empty": "No changes yet. When you or the AI change this project, the changes are kept here.",
+    "end": "Older changes were removed (100 changes or 30 days are kept)",
+    "undo": "Undo",
+    "redo": "Redo",
+    "restoreTitle": "Go back to {{at}}?",
+    "restore": "Restore",
+    "cancel": "Cancel",
+    "restoreBody": "{{n}} later changes will also be undone. You can redo them from the history afterwards.",
+    "openContents": "Show contents",
+    "closeContents": "Hide contents",
+    "studioOnly": "Undo in Studio",
+    "studioRedo": "Redo in Studio",
+    "undoTip": "Undo: {{title}}",
+    "redoTip": "Redo: {{title}}",
+    "nothingToUndo": "Nothing to undo"
+  }
+}

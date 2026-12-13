@@ -1,0 +1,120 @@
+export type ToolEffect = 'read' | 'change'
+
+const EFFECTS: Record<string, ToolEffect> = {
+  // Read: nothing of the video (or the world outside it) changes.
+  read: 'read',
+  documents_list: 'read',
+  documents_add: 'change',
+  documents_read: 'change',
+  documents_remove: 'change',
+  documents_cancel: 'change',
+  get_status: 'read',
+  voices_list: 'read',
+  attachments_list: 'read',
+  attachments_read: 'read',
+  files_list: 'read',
+  images_options: 'read',
+  marks_look: 'read',
+  media_search: 'read',
+  music_list: 'read',
+  history_list: 'read',
+  history_at: 'read',
+  music_options: 'read',
+  objects_options: 'read',
+  objects_generation: 'read',
+  tracks_list: 'read',
+  video_options: 'read',
+  video_jobs: 'read',
+  video_job: 'read',
+  clips_list: 'read',
+  works_list: 'read',
+  fetch_url: 'read',
+  search_images: 'read',
+
+  // Change: the video's content, files or settings can be different after it.
+  set_brief: 'change',
+  format_set: 'change',
+  plan_mode: 'change',
+  refs_add: 'change',
+  refs_remove: 'change',
+  refs_tags: 'change',
+  refs_memo: 'change',
+  refs_plan: 'change',
+  refs_analyze: 'change',
+  refs_correct: 'change',
+  refs_policies: 'change',
+  refs_find: 'change',
+  research: 'change',
+  save_notes: 'change',
+  set_research: 'change',
+  save_script: 'change',
+  ask_reader: 'change',
+  edit_script: 'change',
+  script_rewrite: 'change',
+  split_beats: 'change',
+  update_beat: 'change',
+  beats_refs: 'change',
+  reorder_beats: 'change',
+  remove_beat: 'change',
+  insert_beat: 'change',
+  set_beats: 'change',
+  generate_image: 'change',
+  find_image: 'change',
+  select_image: 'change',
+  images_make: 'change',
+  images_replace: 'change',
+  synthesize: 'change',
+  audio_sample: 'change',
+  music_generate: 'change',
+  music_import: 'change',
+  music_delete: 'change',
+  music_set_cues: 'change',
+  music_first: 'change',
+  music_cue: 'change',
+  beats_use_candidate: 'change',
+  beats_use_asset: 'change',
+  beats_use_attachment: 'change',
+  video_generate: 'change',
+  video_cancel: 'change',
+  clips_delete: 'change',
+  beats_use_clip: 'change',
+  tracks_add: 'change',
+  tracks_move: 'change',
+  tracks_remove: 'change',
+  tracks_set: 'change',
+  clips_add: 'change',
+  clips_set: 'change',
+  clips_remove: 'change',
+  clips_move: 'change',
+  clips_edit: 'change',
+  objects_generate: 'change',
+  files_delete: 'change',
+  attachments_delete: 'change',
+  show: 'change',
+  render: 'change',
+  render_without: 'change',
+  render_delete: 'change',
+  run_cancel: 'change',
+  works_delete: 'change',
+  history_undo: 'change',
+  history_redo: 'change',
+  history_restore: 'change',
+
+  // Run through `runTool` but not ledger ops: the screen's own writes, and the
+  // background music the beats stage makes itself.
+  manual: 'change',
+  make_bgm: 'change',
+}
+
+export function toolEffect(tool: string): ToolEffect {
+  const effect = EFFECTS[tool]
+  if (!effect) {
+    throw new Error(`tool“${tool}” has no effect defined in server/tools.`)
+  }
+  return effect
+}
+
+/** The classified names, for the test that keeps this list level with the ledger. */
+export function classifiedTools(): string[] {
+  return Object.keys(EFFECTS)
+}

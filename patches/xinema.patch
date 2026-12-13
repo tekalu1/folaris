@@ -1,0 +1,115 @@
+diff --git a/src/nodes.ts b/src/nodes.ts
+--- a/src/nodes.ts
++++ b/src/nodes.ts
+@@ -40,4 +40,5 @@
+
+ export type ImageNode = {
+   readonly type: 'image'
++  readonly focus?: readonly [number, number]
+   readonly src: string
+@@ -165,4 +166,5 @@
+
+ export type VideoNode = {
+   readonly type: 'video'
++  readonly focus?: readonly [number, number]
+   readonly src: string
+@@ -207,4 +209,5 @@
+  */
+ export type SoundNode = {
+   readonly type: 'sound'
++  readonly pan?: (frame: number) => number
+   readonly src: string
+diff --git a/src/draw.ts b/src/draw.ts
+--- a/src/draw.ts
++++ b/src/draw.ts
+@@ -202,7 +202,8 @@
+   const img = env.assets.image(n.src)
+   if (img) {
+     const r = fitRect(n.fit ?? 'cover', img.width, img.height, box)
+-    ctx.drawImage(img as never, r.x, r.y, r.w, r.h)
++    ctx.drawImage(img as never, r.x + (box.w - r.w) * ((n.focus?.[0] ?? 0.5) - 0.5),
++      r.y + (box.h - r.h) * ((n.focus?.[1] ?? 0.5) - 0.5), r.w, r.h)
+   } else {
+     drawPlaceholder(ctx, box, n.alt)
+   }
+@@ -235,7 +236,8 @@
+   const frame = src?.image
+   if (src && frame) {
+     const r = fitRect(n.fit ?? 'cover', src.width, src.height, box)
+-    ctx.drawImage(frame as never, r.x, r.y, r.w, r.h)
++    ctx.drawImage(frame as never, r.x + (box.w - r.w) * ((n.focus?.[0] ?? 0.5) - 0.5),
++      r.y + (box.h - r.h) * ((n.focus?.[1] ?? 0.5) - 0.5), r.w, r.h)
+   } else {
+     drawPlaceholder(ctx, box, n.alt)
+   }
+diff --git a/src/audio.ts b/src/audio.ts
+--- a/src/audio.ts
++++ b/src/audio.ts
+@@ -20,3 +20,4 @@
++  readonly pan?: (frame: number) => number
+   readonly volume: (frame: number) => number
+ }
+
+@@ -25,7 +26,7 @@
+   const volume = typeof v === 'function' ? v : () => v
+   const [ts, te] = node.trim ?? [0]
+   const trim = te === undefined || !Number.isFinite(te) ? { start: ts } : { start: ts, end: te }
+-  return { src: node.src, start, duration: end - start, trim, loop: node.loop ?? false, playbackRate: 1, volume }
++  return { src: node.src, start, duration: end - start, trim, loop: node.loop ?? false, playbackRate: 1, volume, pan: node.pan }
+ }
+
+ function trackOfVideo(node: VideoNode, start: number, end: number): AudioTrack {
+diff --git a/src/browser-audio.ts b/src/browser-audio.ts
+--- a/src/browser-audio.ts
++++ b/src/browser-audio.ts
+@@ -137,7 +137,18 @@
+           gain.gain.linearRampToValueAtTime(vs[k] as number, now + (tStart + k / fps - cur))
+         }
+       }
+-      source.connect(gain).connect(destination)
++      source.connect(gain)
++      if (track.pan) {
++        const panner = ctx.createStereoPanner()
++        // Upmix mono before panning, as in the stereo export.
++        gain.channelCountMode = 'explicit'
++        gain.channelCount = 2
++        panner.pan.setValueAtTime(track.pan(into * fps), now)
++        for (let k = k0 + 1; k <= Math.ceil(track.duration); k++) {
++          panner.pan.linearRampToValueAtTime(track.pan(k), now + (tStart + k / fps - cur))
++        }
++        gain.connect(panner).connect(destination)
++      } else gain.connect(destination)
+       const item = { source, gain }
+       live.add(item)
+       source.onended = () => release(item)
+diff --git a/src/export-audio.ts b/src/export-audio.ts
+--- a/src/export-audio.ts
++++ b/src/export-audio.ts
+@@ -112,6 +112,8 @@
+     const frames = pcm.length / 2
+     if (frames === 0) continue
+     const gains = volumeSamples(track, Math.ceil(track.duration) + 1)
++    const pan = track.pan
++    const pans = pan && Float32Array.from(gains, (_, k) => pan(k))
+     const perSample = fps / sampleRate
+     const rate = track.playbackRate
+     for (let g = lo; g < hi; g++) {
+@@ -137,6 +139,18 @@
+       const k = Math.floor(p)
+       const frac = p - k
+       const gain = (gains[k] as number) * (1 - frac) + (gains[k + 1] as number) * frac
++      if (pans) {
++        // Web Audio StereoPannerNode, stereo input.
++        const balance = pans[k]! * (1 - frac) + pans[k + 1]! * frac
++        const angle = Math.abs(balance) * Math.PI / 2
++        if (balance < 0) {
++          l += r * Math.sin(angle)
++          r *= Math.cos(angle)
++        } else {
++          r += l * Math.sin(angle)
++          l *= Math.cos(angle)
++        }
++      }
+       const o = (g - s0) * 2
+       mix[o] = (mix[o] as number) + l * gain
+       mix[o + 1] = (mix[o + 1] as number) + r * gain

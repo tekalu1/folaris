@@ -1,0 +1,16 @@
+node_modules/
+data/
+dist/
+.env
+*.log
+work/
+outputs/
+.playwright-cli/
+
+temporary/
+
+video/public/three/
+
+output/
+.env.*
+!.env.example

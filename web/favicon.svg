@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <style>
+    .plate { fill: #1f1f21 }
+    .ink { stroke: #f4f4f5 }
+    @media (prefers-color-scheme: light) {
+      .plate { fill: #fcfcfd }
+      .ink { stroke: #1f2026 }
+    }
+  </style>
+  <rect class="plate" width="64" height="64" rx="16" />
+  <g class="ink" fill="none" stroke-linecap="round">
+    <path d="M23 17 C 30 28, 34 38, 42 47" stroke-width="7" />
+    <path d="M44 18 L 20 46" stroke-width="3" />
+  </g>
+</svg>

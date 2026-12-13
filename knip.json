@@ -1,0 +1,15 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "web/src/main.tsx",
+    "shared/types.ts",
+    "shared/docs-contract.ts"
+  ],
+  "project": [
+    "server/**/*.{ts,tsx}",
+    "shared/**/*.{ts,tsx}",
+    "web/**/*.{ts,tsx,mjs,css}",
+    "video/**/*.{ts,tsx}",
+    "scripts/**/*.{ts,mjs,cjs}"
+  ]
+}
