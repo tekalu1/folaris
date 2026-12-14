@@ -1120,7 +1120,7 @@ export function StudioScreen() {
               {panel()}
             </main>
           ) : (
-            <main className="min-h-0 flex-1 overflow-y-auto">
+            <main className="relative min-h-0 flex-1 overflow-y-auto">
               <div className="mx-auto w-full max-w-ch-col px-sp-4 pt-sp-4 lg:pt-sp-6">
                 {notices}
               </div>

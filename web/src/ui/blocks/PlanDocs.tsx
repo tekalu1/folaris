@@ -43,7 +43,7 @@ export function PlanDocs({ tab, tabs, onTab, narrow, className = '', children }:
         {narrow ? null : <span className="flex-1" />}
         <MarkButton target="doc" />
       </div>
-      <div ref={body} className={`min-h-0 flex-1 overflow-auto pt-sp-2 ${narrow ? 'px-sp-3 pb-sp-7' : 'px-sp-4 pb-sp-6'}`}>
+      <div ref={body} className={`relative min-h-0 flex-1 overflow-auto pt-sp-2 ${narrow ? 'px-sp-3 pb-sp-7' : 'px-sp-4 pb-sp-6'}`}>
         <Presence key={tab} show appear={switched} kind="slide" from="down">
           <div role="tabpanel" aria-label={t(`planDocs.tab.${tab}`)} className="flex min-w-0 flex-col gap-sp-3">
             {children}
