@@ -298,7 +298,7 @@
     "elapsed": "Elapsed {{time}}",
     "cancel": "Cancel",
     "cancelling": "Cancelling…",
-    "patience": "A bundle of thousands of pages takes about 7 minutes. You can leave this page and come back.",
+    "patience": "Reading thousands of pages usually takes 5 to 15 minutes. You can leave this page and come back.",
     "failed": {
       "unreadable": "Some PDFs could not be read.",
       "too_large": "The bundle was too large for one request.",
